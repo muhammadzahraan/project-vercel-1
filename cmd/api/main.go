@@ -10,7 +10,7 @@ import (
 func main() {
 	mux := http.NewServeMux()
 	mux.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
-		fmt.Fprintln(w, "Halo dari Go di Vercel coba dulu")
+		fmt.Fprintln(w, "Halo dari Go By MuhammadZahraan di Vercel coba dulu")
 	})
 
 	port := os.Getenv("PORT")
